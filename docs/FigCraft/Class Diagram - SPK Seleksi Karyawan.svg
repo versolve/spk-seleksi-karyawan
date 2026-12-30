@@ -1,0 +1,291 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1512" height="1376" viewBox="0 0 1512 1376" role="img">
+  <title>Class Diagram · SPK Seleksi Calon Karyawan</title>
+  <rect width="1512" height="1376" fill="#FFFFFF" />
+  <rect x="64" y="49" width="45" height="5" rx="2" fill="#176D91" stroke="none" stroke-width="1.35" />
+  <text x="64" y="104.1" font-family="Segoe UI" font-size="35" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="64" y="104.1">Class Diagram</tspan>
+  </text>
+  <text x="64" y="138.26" font-family="Segoe UI" font-size="16" font-weight="400" fill="#557586" text-anchor="start">
+    <tspan x="64" y="138.26">Model domain serta kelas utama untuk menghitung ranking dan menjalankan analisis</tspan>
+  </text>
+  <rect x="54" y="160" width="1404" height="663" rx="17" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <text x="75" y="194.7" font-family="Segoe UI" font-size="20" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="75" y="194.7">Model domain</tspan>
+  </text>
+  <rect x="79" y="230" width="276" height="205" rx="10" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <rect x="79" y="230" width="276" height="36" rx="9" fill="#D9F0F6" stroke="#C8DFE8" stroke-width="1.35" />
+  <text x="91" y="254.12" font-family="Segoe UI" font-size="17" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="91" y="254.12">Lowongan</tspan>
+  </text>
+  <text x="91" y="285.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="91" y="285.54">id: int</tspan>
+  </text>
+  <text x="91" y="306.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="91" y="306.54">posisi: string</tspan>
+  </text>
+  <text x="91" y="327.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="91" y="327.54">kuota: int</tspan>
+  </text>
+  <text x="91" y="348.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="91" y="348.54">status: string</tspan>
+  </text>
+  <text x="91" y="369.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="91" y="369.54">deskripsi: string?</tspan>
+  </text>
+  <rect x="79" y="377" width="276" height="1" rx="0" fill="#C8DFE8" stroke="none" stroke-width="1.35" />
+  <text x="91" y="401.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="91" y="401.54">+ kandidat(): HasMany</tspan>
+  </text>
+  <text x="91" y="422.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="91" y="422.54">+ hasil(): HasManyThrough</tspan>
+  </text>
+  <rect x="442" y="230" width="302" height="247" rx="10" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <rect x="442" y="230" width="302" height="36" rx="9" fill="#D9F0F6" stroke="#C8DFE8" stroke-width="1.35" />
+  <text x="454" y="254.12" font-family="Segoe UI" font-size="17" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="454" y="254.12">Kandidat</tspan>
+  </text>
+  <text x="454" y="285.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="454" y="285.54">id: int</tspan>
+  </text>
+  <text x="454" y="306.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="454" y="306.54">lowongan_id: int</tspan>
+  </text>
+  <text x="454" y="327.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="454" y="327.54">nama: string</tspan>
+  </text>
+  <text x="454" y="348.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="454" y="348.54">email: string?</tspan>
+  </text>
+  <text x="454" y="369.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="454" y="369.54">telepon: string?</tspan>
+  </text>
+  <text x="454" y="390.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="454" y="390.54">catatan: string?</tspan>
+  </text>
+  <rect x="442" y="398" width="302" height="1" rx="0" fill="#C8DFE8" stroke="none" stroke-width="1.35" />
+  <text x="454" y="422.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="454" y="422.54">+ lowongan(): BelongsTo</tspan>
+  </text>
+  <text x="454" y="443.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="454" y="443.54">+ penilaian(): HasMany</tspan>
+  </text>
+  <text x="454" y="464.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="454" y="464.54">+ hasil(): HasOne</tspan>
+  </text>
+  <rect x="831" y="230" width="264" height="184" rx="10" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <rect x="831" y="230" width="264" height="36" rx="9" fill="#D9F0F6" stroke="#C8DFE8" stroke-width="1.35" />
+  <text x="843" y="254.12" font-family="Segoe UI" font-size="17" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="843" y="254.12">Hasil</tspan>
+  </text>
+  <text x="843" y="285.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="843" y="285.54">id: int</tspan>
+  </text>
+  <text x="843" y="306.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="843" y="306.54">kandidat_id: int</tspan>
+  </text>
+  <text x="843" y="327.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="843" y="327.54">skor: float</tspan>
+  </text>
+  <text x="843" y="348.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="843" y="348.54">peringkat: int</tspan>
+  </text>
+  <text x="843" y="369.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="843" y="369.54">keputusan: string</tspan>
+  </text>
+  <rect x="831" y="377" width="264" height="1" rx="0" fill="#C8DFE8" stroke="none" stroke-width="1.35" />
+  <text x="843" y="401.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="843" y="401.54">+ kandidat(): BelongsTo</tspan>
+  </text>
+  <rect x="1163" y="230" width="269" height="184" rx="10" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <rect x="1163" y="230" width="269" height="36" rx="9" fill="#D9F0F6" stroke="#C8DFE8" stroke-width="1.35" />
+  <text x="1175" y="254.12" font-family="Segoe UI" font-size="17" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="1175" y="254.12">User</tspan>
+  </text>
+  <text x="1175" y="285.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="1175" y="285.54">id: int</tspan>
+  </text>
+  <text x="1175" y="306.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="1175" y="306.54">name: string</tspan>
+  </text>
+  <text x="1175" y="327.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="1175" y="327.54">email: string</tspan>
+  </text>
+  <text x="1175" y="348.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="1175" y="348.54">password: string</tspan>
+  </text>
+  <text x="1175" y="369.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="1175" y="369.54">role: string</tspan>
+  </text>
+  <rect x="1163" y="377" width="269" height="1" rx="0" fill="#C8DFE8" stroke="none" stroke-width="1.35" />
+  <text x="1175" y="401.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="1175" y="401.54">+ isHrd(): bool</tspan>
+  </text>
+  <rect x="79" y="559" width="276" height="226" rx="10" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <rect x="79" y="559" width="276" height="36" rx="9" fill="#D9F0F6" stroke="#C8DFE8" stroke-width="1.35" />
+  <text x="91" y="583.12" font-family="Segoe UI" font-size="17" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="91" y="583.12">Kriteria</tspan>
+  </text>
+  <text x="91" y="614.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="91" y="614.54">id: int</tspan>
+  </text>
+  <text x="91" y="635.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="91" y="635.54">kode: string</tspan>
+  </text>
+  <text x="91" y="656.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="91" y="656.54">nama: string</tspan>
+  </text>
+  <text x="91" y="677.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="91" y="677.54">jenis: string</tspan>
+  </text>
+  <text x="91" y="698.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="91" y="698.54">bobot: float</tspan>
+  </text>
+  <text x="91" y="719.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="91" y="719.54">nilai_min, nilai_maks: float</tspan>
+  </text>
+  <text x="91" y="740.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="91" y="740.54">keterangan: string?</tspan>
+  </text>
+  <rect x="79" y="748" width="276" height="1" rx="0" fill="#C8DFE8" stroke="none" stroke-width="1.35" />
+  <text x="91" y="772.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="91" y="772.54">+ totalBobot(): float</tspan>
+  </text>
+  <rect x="442" y="559" width="302" height="131" rx="10" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <rect x="442" y="559" width="302" height="36" rx="9" fill="#D9F0F6" stroke="#C8DFE8" stroke-width="1.35" />
+  <text x="454" y="583.12" font-family="Segoe UI" font-size="17" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="454" y="583.12">Penilaian</tspan>
+  </text>
+  <text x="454" y="614.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="454" y="614.54">id: int</tspan>
+  </text>
+  <text x="454" y="635.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="454" y="635.54">kandidat_id: int</tspan>
+  </text>
+  <text x="454" y="656.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="454" y="656.54">kriteria_id: int</tspan>
+  </text>
+  <text x="454" y="677.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="454" y="677.54">nilai: float</tspan>
+  </text>
+  <polyline points="355,329 442,329" fill="none" stroke="#176D91" stroke-width="1.5" stroke-linejoin="round" />
+  <text x="361" y="315.68" font-family="Segoe UI" font-size="13" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="361" y="315.68">1</tspan>
+  </text>
+  <text x="435" y="315.68" font-family="Segoe UI" font-size="13" font-weight="700" fill="#123F58" text-anchor="end">
+    <tspan x="435" y="315.68">0..*</tspan>
+  </text>
+  <polyline points="744,329 831,329" fill="none" stroke="#176D91" stroke-width="1.5" stroke-linejoin="round" />
+  <text x="750" y="315.68" font-family="Segoe UI" font-size="13" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="750" y="315.68">1</tspan>
+  </text>
+  <text x="825" y="315.68" font-family="Segoe UI" font-size="13" font-weight="700" fill="#123F58" text-anchor="end">
+    <tspan x="825" y="315.68">0..1</tspan>
+  </text>
+  <polyline points="593,477 593,559" fill="none" stroke="#176D91" stroke-width="1.5" stroke-linejoin="round" />
+  <text x="602" y="492.68" font-family="Segoe UI" font-size="13" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="602" y="492.68">1</tspan>
+  </text>
+  <text x="602" y="548.68" font-family="Segoe UI" font-size="13" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="602" y="548.68">0..*</tspan>
+  </text>
+  <polyline points="355,628 442,628" fill="none" stroke="#176D91" stroke-width="1.5" stroke-linejoin="round" />
+  <text x="361" y="615.68" font-family="Segoe UI" font-size="13" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="361" y="615.68">1</tspan>
+  </text>
+  <text x="434" y="615.68" font-family="Segoe UI" font-size="13" font-weight="700" fill="#123F58" text-anchor="end">
+    <tspan x="434" y="615.68">0..*</tspan>
+  </text>
+  <rect x="827" y="571" width="606" height="116" rx="12" fill="#F0F8FB" stroke="#C8DFE8" stroke-width="1.35" />
+  <text x="847" y="601.76" font-family="Segoe UI" font-size="16" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="847" y="601.76">Relasi yang dipakai aplikasi</tspan>
+  </text>
+  <text x="847" y="637.3249999999999" font-family="Segoe UI" font-size="15" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="847" y="637.3249999999999">Lowongan membaca Hasil melalui Kandidat.</tspan>
+    <tspan x="847" y="655.4749999999999">User menyimpan akun dan peran HRD atau Pimpinan.</tspan>
+  </text>
+  <rect x="54" y="846" width="1404" height="480" rx="17" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <text x="75" y="881.7" font-family="Segoe UI" font-size="20" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="75" y="881.7">Layanan DSS</tspan>
+  </text>
+  <rect x="83" y="943" width="432" height="89" rx="10" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <rect x="83" y="943" width="432" height="36" rx="9" fill="#D9F0F6" stroke="#C8DFE8" stroke-width="1.35" />
+  <text x="95" y="967.12" font-family="Segoe UI" font-size="17" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="95" y="967.12">PerhitunganController</tspan>
+  </text>
+  <text x="501" y="965.32" font-family="Segoe UI" font-size="12" font-weight="700" fill="#176D91" text-anchor="end">
+    <tspan x="501" y="965.32">Controller</tspan>
+  </text>
+  <text x="95" y="998.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="95" y="998.54">+ index(request, saw)</tspan>
+  </text>
+  <text x="95" y="1019.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="95" y="1019.54">+ simpan(lowongan, saw)</tspan>
+  </text>
+  <rect x="83" y="1095" width="432" height="89" rx="10" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <rect x="83" y="1095" width="432" height="36" rx="9" fill="#D9F0F6" stroke="#C8DFE8" stroke-width="1.35" />
+  <text x="95" y="1119.12" font-family="Segoe UI" font-size="17" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="95" y="1119.12">AnalisisController</tspan>
+  </text>
+  <text x="501" y="1117.32" font-family="Segoe UI" font-size="12" font-weight="700" fill="#176D91" text-anchor="end">
+    <tspan x="501" y="1117.32">Controller</tspan>
+  </text>
+  <text x="95" y="1150.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="95" y="1150.54">+ index(request, saw, analisis)</tspan>
+  </text>
+  <text x="95" y="1171.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="95" y="1171.54">+ terapkan(request, analisis)</tspan>
+  </text>
+  <rect x="737" y="931" width="665" height="89" rx="10" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <rect x="737" y="931" width="665" height="36" rx="9" fill="#D9F0F6" stroke="#C8DFE8" stroke-width="1.35" />
+  <text x="749" y="955.12" font-family="Segoe UI" font-size="17" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="749" y="955.12">SawService</tspan>
+  </text>
+  <text x="1388" y="953.32" font-family="Segoe UI" font-size="12" font-weight="700" fill="#176D91" text-anchor="end">
+    <tspan x="1388" y="953.32">Service</tspan>
+  </text>
+  <text x="749" y="986.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="749" y="986.54">+ hitung(matriks, kriteria): array</tspan>
+  </text>
+  <text x="749" y="1007.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="749" y="1007.54">+ untukLowongan(lowongan: Lowongan): array</tspan>
+  </text>
+  <rect x="737" y="1066" width="665" height="194" rx="10" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <rect x="737" y="1066" width="665" height="36" rx="9" fill="#D9F0F6" stroke="#C8DFE8" stroke-width="1.35" />
+  <text x="749" y="1090.12" font-family="Segoe UI" font-size="17" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="749" y="1090.12">AnalisisService</tspan>
+  </text>
+  <text x="1388" y="1088.32" font-family="Segoe UI" font-size="12" font-weight="700" fill="#176D91" text-anchor="end">
+    <tspan x="1388" y="1088.32">Service</tspan>
+  </text>
+  <text x="749" y="1121.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="749" y="1121.54">+ skor(normalisasi, bobot): array</tspan>
+  </text>
+  <text x="749" y="1142.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="749" y="1142.54">+ jadikanBobot(kepentingan): array</tspan>
+  </text>
+  <text x="749" y="1163.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="749" y="1163.54">+ bobotRoc(bobot): array</tspan>
+  </text>
+  <text x="749" y="1184.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="749" y="1184.54">+ rentangAman(normalisasi, bobot, kuota): array</tspan>
+  </text>
+  <text x="749" y="1205.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="749" y="1205.54">+ peluangTerpilih(normalisasi, bobot, kuota, variasi): array</tspan>
+  </text>
+  <text x="749" y="1226.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="749" y="1226.54">+ kesimpulan(normalisasi, bobot, kuota, variasi): array</tspan>
+  </text>
+  <text x="749" y="1247.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="749" y="1247.54">+ optimasi(skor, biaya, kuota, anggaran): array</tspan>
+  </text>
+  <polyline points="515,987 737,984" fill="none" stroke="#176D91" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="7 5" />
+  <polyline points="725.07,989.16 737.00,984.00 724.93,979.16" fill="none" stroke="#176D91" stroke-width="1.5" stroke-linejoin="round" />
+  <polyline points="515,1122 620,1122 620,1008 737,1008" fill="none" stroke="#176D91" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="7 5" />
+  <polyline points="725.00,1013.00 737.00,1008.00 725.00,1003.00" fill="none" stroke="#176D91" stroke-width="1.5" stroke-linejoin="round" />
+  <polyline points="515,1163 737,1163" fill="none" stroke="#176D91" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="7 5" />
+  <polyline points="725.00,1168.00 737.00,1163.00 725.00,1158.00" fill="none" stroke="#176D91" stroke-width="1.5" stroke-linejoin="round" />
+  <text x="88" y="1265.04" font-family="Segoe UI" font-size="14" font-weight="400" fill="#557586" text-anchor="start">
+    <tspan x="88" y="1265.04">Panah putus-putus menunjukkan pemakaian kelas.</tspan>
+  </text>
+</svg>

@@ -1,0 +1,192 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1512" height="1615" viewBox="0 0 1512 1615" role="img">
+  <title>Activity Diagram · SPK Seleksi Calon Karyawan</title>
+  <rect width="1512" height="1615" fill="#FFFFFF" />
+  <rect x="64" y="49" width="45" height="5" rx="2" fill="#176D91" stroke="none" stroke-width="1.35" />
+  <text x="64" y="104.1" font-family="Segoe UI" font-size="35" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="64" y="104.1">Activity Diagram</tspan>
+  </text>
+  <text x="64" y="138.26" font-family="Segoe UI" font-size="16" font-weight="400" fill="#557586" text-anchor="start">
+    <tspan x="64" y="138.26">Proses seleksi calon karyawan dengan metode SAW</tspan>
+  </text>
+  <rect x="62" y="162" width="1388" height="1411" rx="14" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <rect x="62" y="162" width="441" height="1411" rx="0" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <rect x="62" y="162" width="441" height="49" rx="0" fill="#123F58" stroke="#123F58" stroke-width="1.35" />
+  <text x="282.5" y="193.7" font-family="Segoe UI" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">
+    <tspan x="282.5" y="193.7">HRD</tspan>
+  </text>
+  <rect x="503" y="162" width="505" height="1411" rx="0" fill="#F0F8FB" stroke="#C8DFE8" stroke-width="1.35" />
+  <rect x="503" y="162" width="505" height="49" rx="0" fill="#123F58" stroke="#123F58" stroke-width="1.35" />
+  <text x="755.5" y="193.7" font-family="Segoe UI" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">
+    <tspan x="755.5" y="193.7">Sistem</tspan>
+  </text>
+  <rect x="1008" y="162" width="442" height="1411" rx="0" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <rect x="1008" y="162" width="442" height="49" rx="0" fill="#123F58" stroke="#123F58" stroke-width="1.35" />
+  <text x="1229.0" y="193.7" font-family="Segoe UI" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">
+    <tspan x="1229.0" y="193.7">HRD / Pimpinan</tspan>
+  </text>
+  <circle cx="283" cy="242" r="12" fill="#123F58" stroke="#123F58" stroke-width="2" />
+  <rect x="117" y="274" width="332" height="69" rx="12" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <text x="283.0" y="302.12" font-family="Segoe UI" font-size="17" font-weight="700" fill="#123F58" text-anchor="middle">
+    <tspan x="283.0" y="302.12">Siapkan data seleksi</tspan>
+  </text>
+  <text x="283.0" y="329.04" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="middle">
+    <tspan x="283.0" y="329.04">Lowongan, kandidat, kriteria, dan bobot</tspan>
+  </text>
+  <rect x="117" y="379" width="332" height="62" rx="12" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <text x="283.0" y="407.12" font-family="Segoe UI" font-size="17" font-weight="700" fill="#123F58" text-anchor="middle">
+    <tspan x="283.0" y="407.12">Isi nilai kandidat</tspan>
+  </text>
+  <text x="283.0" y="430.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="middle">
+    <tspan x="283.0" y="430.54">Satu nilai untuk setiap kriteria kandidat</tspan>
+  </text>
+  <polygon points="283.0,460 296,473.0 283.0,486 270,473.0" fill="#D9F0F6" stroke="#176D91" stroke-width="1.5" />
+  <rect x="117" y="507" width="332" height="58" rx="12" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <text x="283.0" y="542.12" font-family="Segoe UI" font-size="17" font-weight="700" fill="#123F58" text-anchor="middle">
+    <tspan x="283.0" y="542.12">Buka Perhitungan SAW</tspan>
+  </text>
+  <rect x="565" y="507" width="380" height="58" rx="12" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <text x="755.0" y="542.12" font-family="Segoe UI" font-size="17" font-weight="700" fill="#123F58" text-anchor="middle">
+    <tspan x="755.0" y="542.12">Ambil kandidat dengan nilai lengkap</tspan>
+  </text>
+  <polygon points="755.0,601 906,653.0 755.0,705 604,653.0" fill="#D9F0F6" stroke="#176D91" stroke-width="1.5" />
+  <text x="755.0" y="649.0" font-family="Segoe UI" font-size="15" font-weight="700" fill="#123F58" text-anchor="middle">Total bobot = 1 dan ada</text>
+  <text x="755.0" y="667.0" font-family="Segoe UI" font-size="15" font-weight="700" fill="#123F58" text-anchor="middle">kandidat lengkap?</text>
+  <rect x="117" y="619" width="332" height="68" rx="12" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <text x="283.0" y="647.12" font-family="Segoe UI" font-size="17" font-weight="700" fill="#123F58" text-anchor="middle">
+    <tspan x="283.0" y="647.12">Lengkapi nilai atau atur bobot</tspan>
+  </text>
+  <text x="283.0" y="673.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="middle">
+    <tspan x="283.0" y="673.54">Tambahkan kriteria jika diperlukan</tspan>
+  </text>
+  <rect x="565" y="737" width="380" height="90" rx="12" fill="#176D91" stroke="#176D91" stroke-width="1.35" />
+  <text x="755.0" y="765.12" font-family="Segoe UI" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">
+    <tspan x="755.0" y="765.12">Normalisasi nilai SAW</tspan>
+  </text>
+  <text x="755.0" y="794.0699999999999" font-family="Segoe UI" font-size="14" font-weight="400" fill="#E3F4FA" text-anchor="middle">
+    <tspan x="755.0" y="794.0699999999999">Benefit · nilai ÷ maksimum</tspan>
+    <tspan x="755.0" y="811.01">Cost · minimum ÷ nilai</tspan>
+  </text>
+  <rect x="565" y="856" width="380" height="60" rx="12" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <text x="755.0" y="884.12" font-family="Segoe UI" font-size="17" font-weight="700" fill="#123F58" text-anchor="middle">
+    <tspan x="755.0" y="884.12">Hitung skor berbobot</tspan>
+  </text>
+  <text x="755.0" y="906.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="middle">
+    <tspan x="755.0" y="906.54">Jumlahkan nilai normalisasi × bobot</tspan>
+  </text>
+  <rect x="565" y="945" width="380" height="64" rx="12" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <text x="755.0" y="973.12" font-family="Segoe UI" font-size="17" font-weight="700" fill="#123F58" text-anchor="middle">
+    <tspan x="755.0" y="973.12">Tampilkan ranking</tspan>
+  </text>
+  <text x="755.0" y="997.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="middle">
+    <tspan x="755.0" y="997.54">Skor tertinggi di urutan teratas</tspan>
+  </text>
+  <rect x="117" y="945" width="332" height="64" rx="12" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <text x="283.0" y="973.12" font-family="Segoe UI" font-size="17" font-weight="700" fill="#123F58" text-anchor="middle">
+    <tspan x="283.0" y="973.12">Telaah ranking</tspan>
+  </text>
+  <text x="283.0" y="997.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="middle">
+    <tspan x="283.0" y="997.54">Simulasi atau optimasi bersifat opsional</tspan>
+  </text>
+  <rect x="117" y="1052" width="332" height="62" rx="12" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <text x="283.0" y="1089.12" font-family="Segoe UI" font-size="17" font-weight="700" fill="#123F58" text-anchor="middle">
+    <tspan x="283.0" y="1089.12">Simpan ranking ke laporan</tspan>
+  </text>
+  <rect x="565" y="1052" width="380" height="62" rx="12" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <text x="755.0" y="1089.12" font-family="Segoe UI" font-size="17" font-weight="700" fill="#123F58" text-anchor="middle">
+    <tspan x="755.0" y="1089.12">Simpan skor dan peringkat</tspan>
+  </text>
+  <rect x="1059" y="1052" width="337" height="62" rx="12" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <text x="1227.5" y="1089.12" font-family="Segoe UI" font-size="17" font-weight="700" fill="#123F58" text-anchor="middle">
+    <tspan x="1227.5" y="1089.12">Buka laporan dan telaah rekomendasi</tspan>
+  </text>
+  <polygon points="1227.0,1141 1240,1154.0 1227.0,1167 1214,1154.0" fill="#D9F0F6" stroke="#176D91" stroke-width="1.5" />
+  <rect x="1059" y="1188" width="337" height="65" rx="12" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <text x="1227.5" y="1216.12" font-family="Segoe UI" font-size="17" font-weight="700" fill="#123F58" text-anchor="middle">
+    <tspan x="1227.5" y="1216.12">Pilih keputusan kandidat</tspan>
+  </text>
+  <text x="1227.5" y="1241.04" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="middle">
+    <tspan x="1227.5" y="1241.04">Menunggu, diterima, atau ditolak</tspan>
+  </text>
+  <rect x="565" y="1188" width="380" height="65" rx="12" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <text x="755.0" y="1226.62" font-family="Segoe UI" font-size="17" font-weight="700" fill="#123F58" text-anchor="middle">
+    <tspan x="755.0" y="1226.62">Periksa kuota penerimaan</tspan>
+  </text>
+  <polygon points="755.0,1288 906,1340.0 755.0,1392 604,1340.0" fill="#D9F0F6" stroke="#176D91" stroke-width="1.5" />
+  <text x="755.0" y="1336.0" font-family="Segoe UI" font-size="15" font-weight="700" fill="#123F58" text-anchor="middle">Status diterima dan</text>
+  <text x="755.0" y="1354.0" font-family="Segoe UI" font-size="15" font-weight="700" fill="#123F58" text-anchor="middle">kuota sudah penuh?</text>
+  <rect x="1059" y="1308" width="337" height="64" rx="12" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <text x="1227.5" y="1336.12" font-family="Segoe UI" font-size="17" font-weight="700" fill="#123F58" text-anchor="middle">
+    <tspan x="1227.5" y="1336.12">Tinjau ulang keputusan</tspan>
+  </text>
+  <text x="1227.5" y="1360.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="middle">
+    <tspan x="1227.5" y="1360.54">Sistem menampilkan pesan kuota penuh</tspan>
+  </text>
+  <rect x="565" y="1423" width="380" height="61" rx="12" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <text x="755.0" y="1451.12" font-family="Segoe UI" font-size="17" font-weight="700" fill="#123F58" text-anchor="middle">
+    <tspan x="755.0" y="1451.12">Simpan keputusan kandidat</tspan>
+  </text>
+  <text x="755.0" y="1474.04" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="middle">
+    <tspan x="755.0" y="1474.04">Status tercatat pada laporan</tspan>
+  </text>
+  <circle cx="755" cy="1519" r="12" fill="#FFFFFF" stroke="#123F58" stroke-width="2" />
+  <circle cx="755" cy="1519" r="7" fill="#123F58" />
+  <polyline points="283,254 283,274" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="278.00,262.00 283.00,274.00 288.00,262.00" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="283,343 283,379" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="278.00,367.00 283.00,379.00 288.00,367.00" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="283,441 283,460" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="278.00,448.00 283.00,460.00 288.00,448.00" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="283,486 283,507" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="278.00,495.00 283.00,507.00 288.00,495.00" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="449,536 565,536" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="553.00,541.00 565.00,536.00 553.00,531.00" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="755,565 755,601" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="750.00,589.00 755.00,601.00 760.00,589.00" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="604,653 449,653" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="461.00,648.00 449.00,653.00 461.00,658.00" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <text x="531.0" y="642.04" font-family="Segoe UI" font-size="14" font-weight="700" fill="#123F58" text-anchor="middle">
+    <tspan x="531.0" y="642.04">[Tidak]</tspan>
+  </text>
+  <polyline points="117,653 91,653 91,473 270,473" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="258.00,478.00 270.00,473.00 258.00,468.00" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="755,705 755,737" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="750.00,725.00 755.00,737.00 760.00,725.00" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <text x="770" y="725.04" font-family="Segoe UI" font-size="14" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="770" y="725.04">[Ya]</tspan>
+  </text>
+  <polyline points="755,827 755,856" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="750.00,844.00 755.00,856.00 760.00,844.00" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="755,916 755,945" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="750.00,933.00 755.00,945.00 760.00,933.00" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="565,977 449,977" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="461.00,972.00 449.00,977.00 461.00,982.00" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="283,1009 283,1052" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="278.00,1040.00 283.00,1052.00 288.00,1040.00" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="449,1083 565,1083" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="553.00,1088.00 565.00,1083.00 553.00,1078.00" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="945,1083 1059,1083" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="1047.00,1088.00 1059.00,1083.00 1047.00,1078.00" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="1227,1114 1227,1141" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="1222.00,1129.00 1227.00,1141.00 1232.00,1129.00" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="1227,1167 1227,1188" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="1222.00,1176.00 1227.00,1188.00 1232.00,1176.00" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="1059,1220 945,1220" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="957.00,1215.00 945.00,1220.00 957.00,1225.00" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="755,1253 755,1288" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="750.00,1276.00 755.00,1288.00 760.00,1276.00" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="906,1340 1059,1340" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="1047.00,1345.00 1059.00,1340.00 1047.00,1335.00" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <text x="990.5" y="1329.04" font-family="Segoe UI" font-size="14" font-weight="700" fill="#123F58" text-anchor="middle">
+    <tspan x="990.5" y="1329.04">[Ya]</tspan>
+  </text>
+  <polyline points="1396,1340 1419,1340 1419,1154 1240,1154" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="1252.00,1149.00 1240.00,1154.00 1252.00,1159.00" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="755,1392 755,1423" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="750.00,1411.00 755.00,1423.00 760.00,1411.00" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <text x="768" y="1412.54" font-family="Segoe UI" font-size="14" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="768" y="1412.54">[Tidak]</tspan>
+  </text>
+  <polyline points="755,1484 755,1507" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+  <polyline points="750.00,1495.00 755.00,1507.00 760.00,1495.00" fill="none" stroke="#176D91" stroke-width="1.65" stroke-linejoin="round" />
+</svg>

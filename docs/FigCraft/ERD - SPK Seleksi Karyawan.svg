@@ -1,0 +1,627 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1512" height="1126" viewBox="0 0 1512 1126" role="img">
+  <title>Perancangan Basis Data · SPK Seleksi Calon Karyawan</title>
+  <rect width="1512" height="1126" fill="#FFFFFF" />
+  <rect x="64" y="49" width="45" height="5" rx="2" fill="#176D91" stroke="none" stroke-width="1.35" />
+  <text x="64" y="104.1" font-family="Segoe UI" font-size="35" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="64" y="104.1">Perancangan Basis Data</tspan>
+  </text>
+  <text x="64" y="138.26" font-family="Segoe UI" font-size="16" font-weight="400" fill="#557586" text-anchor="start">
+    <tspan x="64" y="138.26">ERD fisik MySQL · Enam tabel aplikasi berdasarkan migration Laravel</tspan>
+  </text>
+  <rect x="62" y="211" width="418" height="273" rx="11" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <rect x="62" y="211" width="418" height="40" rx="10" fill="#123F58" stroke="#123F58" stroke-width="1.35" />
+  <text x="77" y="237.48" font-family="Segoe UI" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="start">
+    <tspan x="77" y="237.48">lowongan</tspan>
+  </text>
+  <rect x="63" y="251" width="416" height="25" rx="0" fill="#F0F8FB" stroke="none" stroke-width="1.35" />
+  <text x="74" y="268.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="74" y="268.18">Kunci</tspan>
+  </text>
+  <text x="131" y="268.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="131" y="268.18">Kolom</tspan>
+  </text>
+  <text x="248" y="268.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="248" y="268.18">Tipe / atribut</tspan>
+  </text>
+  <text x="74" y="293.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="74" y="293.18">PK</tspan>
+  </text>
+  <text x="131" y="293.54" font-family="Segoe UI" font-size="14" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="131" y="293.54">id</tspan>
+  </text>
+  <text x="248" y="293.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="248" y="293.18">BIGINT UNSIGNED, AI</tspan>
+  </text>
+  <rect x="72" y="301" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="74" y="318.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="74" y="318.18" />
+  </text>
+  <text x="131" y="318.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="131" y="318.54">posisi</tspan>
+  </text>
+  <text x="248" y="318.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="248" y="318.18">VARCHAR(100)</tspan>
+  </text>
+  <rect x="72" y="326" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="74" y="343.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="74" y="343.18" />
+  </text>
+  <text x="131" y="343.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="131" y="343.54">kuota</tspan>
+  </text>
+  <text x="248" y="343.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="248" y="343.18">SMALLINT UNSIGNED = 1</tspan>
+  </text>
+  <rect x="72" y="351" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="74" y="368.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="74" y="368.18" />
+  </text>
+  <text x="131" y="368.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="131" y="368.54">status</tspan>
+  </text>
+  <text x="248" y="368.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="248" y="368.18">ENUM = dibuka</tspan>
+  </text>
+  <rect x="72" y="376" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="74" y="393.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="74" y="393.18" />
+  </text>
+  <text x="131" y="393.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="131" y="393.54">deskripsi</tspan>
+  </text>
+  <text x="248" y="393.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="248" y="393.18">TEXT NULL</tspan>
+  </text>
+  <rect x="72" y="401" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="74" y="418.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="74" y="418.18" />
+  </text>
+  <text x="131" y="418.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="131" y="418.54">created_at</tspan>
+  </text>
+  <text x="248" y="418.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="248" y="418.18">TIMESTAMP NULL</tspan>
+  </text>
+  <rect x="72" y="426" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="74" y="443.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="74" y="443.18" />
+  </text>
+  <text x="131" y="443.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="131" y="443.54">updated_at</tspan>
+  </text>
+  <text x="248" y="443.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="248" y="443.18">TIMESTAMP NULL</tspan>
+  </text>
+  <rect x="63" y="451" width="416" height="33" rx="0" fill="#F0F8FB" stroke="none" stroke-width="1.35" />
+  <text x="74" y="470.82" font-family="Segoe UI" font-size="12" font-weight="700" fill="#33596A" text-anchor="start">
+    <tspan x="74" y="470.82">status ∈ {dibuka, ditutup}</tspan>
+  </text>
+  <rect x="547" y="211" width="418" height="265" rx="11" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <rect x="547" y="211" width="418" height="40" rx="10" fill="#123F58" stroke="#123F58" stroke-width="1.35" />
+  <text x="562" y="237.48" font-family="Segoe UI" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="start">
+    <tspan x="562" y="237.48">kandidat</tspan>
+  </text>
+  <rect x="548" y="251" width="416" height="25" rx="0" fill="#F0F8FB" stroke="none" stroke-width="1.35" />
+  <text x="559" y="268.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="559" y="268.18">Kunci</tspan>
+  </text>
+  <text x="616" y="268.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="616" y="268.18">Kolom</tspan>
+  </text>
+  <text x="733" y="268.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="733" y="268.18">Tipe / atribut</tspan>
+  </text>
+  <text x="559" y="293.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="559" y="293.18">PK</tspan>
+  </text>
+  <text x="616" y="293.54" font-family="Segoe UI" font-size="14" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="616" y="293.54">id</tspan>
+  </text>
+  <text x="733" y="293.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="733" y="293.18">BIGINT UNSIGNED, AI</tspan>
+  </text>
+  <rect x="557" y="301" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="559" y="318.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="559" y="318.18">FK</tspan>
+  </text>
+  <text x="616" y="318.54" font-family="Segoe UI" font-size="14" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="616" y="318.54">lowongan_id</tspan>
+  </text>
+  <text x="733" y="318.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="733" y="318.18">BIGINT UNSIGNED</tspan>
+  </text>
+  <rect x="557" y="326" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="559" y="343.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="559" y="343.18" />
+  </text>
+  <text x="616" y="343.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="616" y="343.54">nama</tspan>
+  </text>
+  <text x="733" y="343.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="733" y="343.18">VARCHAR(100)</tspan>
+  </text>
+  <rect x="557" y="351" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="559" y="368.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="559" y="368.18" />
+  </text>
+  <text x="616" y="368.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="616" y="368.54">email</tspan>
+  </text>
+  <text x="733" y="368.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="733" y="368.18">VARCHAR(255) NULL</tspan>
+  </text>
+  <rect x="557" y="376" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="559" y="393.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="559" y="393.18" />
+  </text>
+  <text x="616" y="393.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="616" y="393.54">telepon</tspan>
+  </text>
+  <text x="733" y="393.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="733" y="393.18">VARCHAR(20) NULL</tspan>
+  </text>
+  <rect x="557" y="401" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="559" y="418.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="559" y="418.18" />
+  </text>
+  <text x="616" y="418.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="616" y="418.54">catatan</tspan>
+  </text>
+  <text x="733" y="418.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="733" y="418.18">TEXT NULL</tspan>
+  </text>
+  <rect x="557" y="426" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="559" y="443.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="559" y="443.18" />
+  </text>
+  <text x="616" y="443.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="616" y="443.54">created_at</tspan>
+  </text>
+  <text x="733" y="443.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="733" y="443.18">TIMESTAMP NULL</tspan>
+  </text>
+  <rect x="557" y="451" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="559" y="468.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="559" y="468.18" />
+  </text>
+  <text x="616" y="468.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="616" y="468.54">updated_at</tspan>
+  </text>
+  <text x="733" y="468.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="733" y="468.18">TIMESTAMP NULL</tspan>
+  </text>
+  <rect x="1032" y="211" width="418" height="273" rx="11" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <rect x="1032" y="211" width="418" height="40" rx="10" fill="#123F58" stroke="#123F58" stroke-width="1.35" />
+  <text x="1047" y="237.48" font-family="Segoe UI" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="start">
+    <tspan x="1047" y="237.48">hasil</tspan>
+  </text>
+  <rect x="1033" y="251" width="416" height="25" rx="0" fill="#F0F8FB" stroke="none" stroke-width="1.35" />
+  <text x="1044" y="268.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="1044" y="268.18">Kunci</tspan>
+  </text>
+  <text x="1101" y="268.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="1101" y="268.18">Kolom</tspan>
+  </text>
+  <text x="1218" y="268.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="1218" y="268.18">Tipe / atribut</tspan>
+  </text>
+  <text x="1044" y="293.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="1044" y="293.18">PK</tspan>
+  </text>
+  <text x="1101" y="293.54" font-family="Segoe UI" font-size="14" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="1101" y="293.54">id</tspan>
+  </text>
+  <text x="1218" y="293.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="1218" y="293.18">BIGINT UNSIGNED, AI</tspan>
+  </text>
+  <rect x="1042" y="301" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="1044" y="318.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="1044" y="318.18">FK/UQ</tspan>
+  </text>
+  <text x="1101" y="318.54" font-family="Segoe UI" font-size="14" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="1101" y="318.54">kandidat_id</tspan>
+  </text>
+  <text x="1218" y="318.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="1218" y="318.18">BIGINT UNSIGNED</tspan>
+  </text>
+  <rect x="1042" y="326" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="1044" y="343.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="1044" y="343.18" />
+  </text>
+  <text x="1101" y="343.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="1101" y="343.54">skor</tspan>
+  </text>
+  <text x="1218" y="343.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="1218" y="343.18">DECIMAL(8,6)</tspan>
+  </text>
+  <rect x="1042" y="351" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="1044" y="368.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="1044" y="368.18" />
+  </text>
+  <text x="1101" y="368.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="1101" y="368.54">peringkat</tspan>
+  </text>
+  <text x="1218" y="368.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="1218" y="368.18">SMALLINT UNSIGNED</tspan>
+  </text>
+  <rect x="1042" y="376" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="1044" y="393.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="1044" y="393.18" />
+  </text>
+  <text x="1101" y="393.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="1101" y="393.54">keputusan</tspan>
+  </text>
+  <text x="1218" y="393.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="1218" y="393.18">ENUM = menunggu</tspan>
+  </text>
+  <rect x="1042" y="401" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="1044" y="418.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="1044" y="418.18" />
+  </text>
+  <text x="1101" y="418.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="1101" y="418.54">created_at</tspan>
+  </text>
+  <text x="1218" y="418.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="1218" y="418.18">TIMESTAMP NULL</tspan>
+  </text>
+  <rect x="1042" y="426" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="1044" y="443.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="1044" y="443.18" />
+  </text>
+  <text x="1101" y="443.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="1101" y="443.54">updated_at</tspan>
+  </text>
+  <text x="1218" y="443.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="1218" y="443.18">TIMESTAMP NULL</tspan>
+  </text>
+  <rect x="1033" y="451" width="416" height="33" rx="0" fill="#F0F8FB" stroke="none" stroke-width="1.35" />
+  <text x="1044" y="470.82" font-family="Segoe UI" font-size="12" font-weight="700" fill="#33596A" text-anchor="start">
+    <tspan x="1044" y="470.82">keputusan ∈ {menunggu, diterima, ditolak}</tspan>
+  </text>
+  <rect x="62" y="600" width="418" height="342" rx="11" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <rect x="62" y="600" width="418" height="40" rx="10" fill="#123F58" stroke="#123F58" stroke-width="1.35" />
+  <text x="77" y="626.48" font-family="Segoe UI" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="start">
+    <tspan x="77" y="626.48">users</tspan>
+  </text>
+  <rect x="63" y="640" width="416" height="25" rx="0" fill="#F0F8FB" stroke="none" stroke-width="1.35" />
+  <text x="74" y="657.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="74" y="657.18">Kunci</tspan>
+  </text>
+  <text x="131" y="657.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="131" y="657.18">Kolom</tspan>
+  </text>
+  <text x="248" y="657.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="248" y="657.18">Tipe / atribut</tspan>
+  </text>
+  <text x="74" y="682.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="74" y="682.18">PK</tspan>
+  </text>
+  <text x="131" y="682.54" font-family="Segoe UI" font-size="14" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="131" y="682.54">id</tspan>
+  </text>
+  <text x="248" y="682.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="248" y="682.18">BIGINT UNSIGNED, AI</tspan>
+  </text>
+  <rect x="72" y="690" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="74" y="707.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="74" y="707.18" />
+  </text>
+  <text x="131" y="707.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="131" y="707.54">name</tspan>
+  </text>
+  <text x="248" y="707.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="248" y="707.18">VARCHAR(255)</tspan>
+  </text>
+  <rect x="72" y="715" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="74" y="732.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="74" y="732.18">UQ</tspan>
+  </text>
+  <text x="131" y="732.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="131" y="732.54">email</tspan>
+  </text>
+  <text x="248" y="732.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="248" y="732.18">VARCHAR(255)</tspan>
+  </text>
+  <rect x="72" y="740" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="74" y="757.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="74" y="757.18" />
+  </text>
+  <text x="131" y="757.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="131" y="757.54">email_verified_at</tspan>
+  </text>
+  <text x="248" y="757.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="248" y="757.18">TIMESTAMP NULL</tspan>
+  </text>
+  <rect x="72" y="765" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="74" y="782.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="74" y="782.18" />
+  </text>
+  <text x="131" y="782.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="131" y="782.54">password</tspan>
+  </text>
+  <text x="248" y="782.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="248" y="782.18">VARCHAR(255)</tspan>
+  </text>
+  <rect x="72" y="790" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="74" y="807.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="74" y="807.18" />
+  </text>
+  <text x="131" y="807.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="131" y="807.54">role</tspan>
+  </text>
+  <text x="248" y="807.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="248" y="807.18">ENUM = hrd</tspan>
+  </text>
+  <rect x="72" y="815" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="74" y="832.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="74" y="832.18" />
+  </text>
+  <text x="131" y="832.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="131" y="832.54">remember_token</tspan>
+  </text>
+  <text x="248" y="832.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="248" y="832.18">VARCHAR(100) NULL</tspan>
+  </text>
+  <rect x="72" y="840" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="74" y="857.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="74" y="857.18" />
+  </text>
+  <text x="131" y="857.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="131" y="857.54">created_at</tspan>
+  </text>
+  <text x="248" y="857.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="248" y="857.18">TIMESTAMP NULL</tspan>
+  </text>
+  <rect x="72" y="865" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="74" y="882.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="74" y="882.18" />
+  </text>
+  <text x="131" y="882.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="131" y="882.54">updated_at</tspan>
+  </text>
+  <text x="248" y="882.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="248" y="882.18">TIMESTAMP NULL</tspan>
+  </text>
+  <rect x="63" y="890" width="416" height="52" rx="0" fill="#F0F8FB" stroke="none" stroke-width="1.35" />
+  <text x="74" y="909.82" font-family="Segoe UI" font-size="12" font-weight="700" fill="#33596A" text-anchor="start">
+    <tspan x="74" y="909.82">role ∈ {hrd, pimpinan}</tspan>
+  </text>
+  <text x="74" y="928.82" font-family="Segoe UI" font-size="12" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="74" y="928.82">Akun dan peran pengguna.</tspan>
+  </text>
+  <rect x="547" y="600" width="418" height="267" rx="11" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <rect x="547" y="600" width="418" height="40" rx="10" fill="#123F58" stroke="#123F58" stroke-width="1.35" />
+  <text x="562" y="626.48" font-family="Segoe UI" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="start">
+    <tspan x="562" y="626.48">penilaian</tspan>
+  </text>
+  <rect x="548" y="640" width="416" height="25" rx="0" fill="#F0F8FB" stroke="none" stroke-width="1.35" />
+  <text x="559" y="657.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="559" y="657.18">Kunci</tspan>
+  </text>
+  <text x="616" y="657.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="616" y="657.18">Kolom</tspan>
+  </text>
+  <text x="733" y="657.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="733" y="657.18">Tipe / atribut</tspan>
+  </text>
+  <text x="559" y="682.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="559" y="682.18">PK</tspan>
+  </text>
+  <text x="616" y="682.54" font-family="Segoe UI" font-size="14" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="616" y="682.54">id</tspan>
+  </text>
+  <text x="733" y="682.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="733" y="682.18">BIGINT UNSIGNED, AI</tspan>
+  </text>
+  <rect x="557" y="690" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="559" y="707.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="559" y="707.18">FK</tspan>
+  </text>
+  <text x="616" y="707.54" font-family="Segoe UI" font-size="14" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="616" y="707.54">kandidat_id</tspan>
+  </text>
+  <text x="733" y="707.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="733" y="707.18">BIGINT UNSIGNED</tspan>
+  </text>
+  <rect x="557" y="715" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="559" y="732.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="559" y="732.18">FK</tspan>
+  </text>
+  <text x="616" y="732.54" font-family="Segoe UI" font-size="14" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="616" y="732.54">kriteria_id</tspan>
+  </text>
+  <text x="733" y="732.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="733" y="732.18">BIGINT UNSIGNED</tspan>
+  </text>
+  <rect x="557" y="740" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="559" y="757.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="559" y="757.18" />
+  </text>
+  <text x="616" y="757.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="616" y="757.54">nilai</tspan>
+  </text>
+  <text x="733" y="757.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="733" y="757.18">DECIMAL(10,2)</tspan>
+  </text>
+  <rect x="557" y="765" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="559" y="782.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="559" y="782.18" />
+  </text>
+  <text x="616" y="782.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="616" y="782.54">created_at</tspan>
+  </text>
+  <text x="733" y="782.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="733" y="782.18">TIMESTAMP NULL</tspan>
+  </text>
+  <rect x="557" y="790" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="559" y="807.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="559" y="807.18" />
+  </text>
+  <text x="616" y="807.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="616" y="807.54">updated_at</tspan>
+  </text>
+  <text x="733" y="807.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="733" y="807.18">TIMESTAMP NULL</tspan>
+  </text>
+  <rect x="548" y="815" width="416" height="52" rx="0" fill="#F0F8FB" stroke="none" stroke-width="1.35" />
+  <text x="559" y="834.82" font-family="Segoe UI" font-size="12" font-weight="700" fill="#33596A" text-anchor="start">
+    <tspan x="559" y="834.82">UNIQUE (kandidat_id, kriteria_id)</tspan>
+  </text>
+  <text x="559" y="853.82" font-family="Segoe UI" font-size="12" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="559" y="853.82">Satu nilai per kandidat dan kriteria.</tspan>
+  </text>
+  <rect x="1032" y="600" width="418" height="348" rx="11" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <rect x="1032" y="600" width="418" height="40" rx="10" fill="#123F58" stroke="#123F58" stroke-width="1.35" />
+  <text x="1047" y="626.48" font-family="Segoe UI" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="start">
+    <tspan x="1047" y="626.48">kriteria</tspan>
+  </text>
+  <rect x="1033" y="640" width="416" height="25" rx="0" fill="#F0F8FB" stroke="none" stroke-width="1.35" />
+  <text x="1044" y="657.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="1044" y="657.18">Kunci</tspan>
+  </text>
+  <text x="1101" y="657.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="1101" y="657.18">Kolom</tspan>
+  </text>
+  <text x="1218" y="657.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="1218" y="657.18">Tipe / atribut</tspan>
+  </text>
+  <text x="1044" y="682.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="1044" y="682.18">PK</tspan>
+  </text>
+  <text x="1101" y="682.54" font-family="Segoe UI" font-size="14" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="1101" y="682.54">id</tspan>
+  </text>
+  <text x="1218" y="682.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="1218" y="682.18">BIGINT UNSIGNED, AI</tspan>
+  </text>
+  <rect x="1042" y="690" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="1044" y="707.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="1044" y="707.18">UQ</tspan>
+  </text>
+  <text x="1101" y="707.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="1101" y="707.54">kode</tspan>
+  </text>
+  <text x="1218" y="707.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="1218" y="707.18">VARCHAR(5)</tspan>
+  </text>
+  <rect x="1042" y="715" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="1044" y="732.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="1044" y="732.18" />
+  </text>
+  <text x="1101" y="732.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="1101" y="732.54">nama</tspan>
+  </text>
+  <text x="1218" y="732.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="1218" y="732.18">VARCHAR(100)</tspan>
+  </text>
+  <rect x="1042" y="740" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="1044" y="757.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="1044" y="757.18" />
+  </text>
+  <text x="1101" y="757.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="1101" y="757.54">jenis</tspan>
+  </text>
+  <text x="1218" y="757.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="1218" y="757.18">ENUM</tspan>
+  </text>
+  <rect x="1042" y="765" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="1044" y="782.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="1044" y="782.18" />
+  </text>
+  <text x="1101" y="782.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="1101" y="782.54">bobot</tspan>
+  </text>
+  <text x="1218" y="782.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="1218" y="782.18">DECIMAL(5,4)</tspan>
+  </text>
+  <rect x="1042" y="790" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="1044" y="807.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="1044" y="807.18" />
+  </text>
+  <text x="1101" y="807.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="1101" y="807.54">nilai_min</tspan>
+  </text>
+  <text x="1218" y="807.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="1218" y="807.18">DECIMAL(10,2) = 0</tspan>
+  </text>
+  <rect x="1042" y="815" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="1044" y="832.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="1044" y="832.18" />
+  </text>
+  <text x="1101" y="832.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="1101" y="832.54">nilai_maks</tspan>
+  </text>
+  <text x="1218" y="832.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="1218" y="832.18">DECIMAL(10,2) = 100</tspan>
+  </text>
+  <rect x="1042" y="840" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="1044" y="857.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="1044" y="857.18" />
+  </text>
+  <text x="1101" y="857.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="1101" y="857.54">keterangan</tspan>
+  </text>
+  <text x="1218" y="857.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="1218" y="857.18">VARCHAR(255) NULL</tspan>
+  </text>
+  <rect x="1042" y="865" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="1044" y="882.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="1044" y="882.18" />
+  </text>
+  <text x="1101" y="882.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="1101" y="882.54">created_at</tspan>
+  </text>
+  <text x="1218" y="882.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="1218" y="882.18">TIMESTAMP NULL</tspan>
+  </text>
+  <rect x="1042" y="890" width="398" height="1" rx="0" fill="#E7F0F4" stroke="none" stroke-width="1.35" />
+  <text x="1044" y="907.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#176D91" text-anchor="start">
+    <tspan x="1044" y="907.18" />
+  </text>
+  <text x="1101" y="907.54" font-family="Segoe UI" font-size="14" font-weight="400" fill="#123F58" text-anchor="start">
+    <tspan x="1101" y="907.54">updated_at</tspan>
+  </text>
+  <text x="1218" y="907.18" font-family="Segoe UI" font-size="13" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="1218" y="907.18">TIMESTAMP NULL</tspan>
+  </text>
+  <rect x="1033" y="915" width="416" height="33" rx="0" fill="#F0F8FB" stroke="none" stroke-width="1.35" />
+  <text x="1044" y="934.82" font-family="Segoe UI" font-size="12" font-weight="700" fill="#33596A" text-anchor="start">
+    <tspan x="1044" y="934.82">jenis ∈ {benefit, cost}</tspan>
+  </text>
+  <polyline points="480,315 547,315" fill="none" stroke="#176D91" stroke-width="1.5" stroke-linejoin="round" />
+  <text x="484" y="303.68" font-family="Segoe UI" font-size="13" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="484" y="303.68">1</tspan>
+  </text>
+  <text x="542" y="303.68" font-family="Segoe UI" font-size="13" font-weight="700" fill="#123F58" text-anchor="end">
+    <tspan x="542" y="303.68">0..*</tspan>
+  </text>
+  <polyline points="965,315 1032,315" fill="none" stroke="#176D91" stroke-width="1.5" stroke-linejoin="round" />
+  <text x="969" y="303.68" font-family="Segoe UI" font-size="13" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="969" y="303.68">1</tspan>
+  </text>
+  <text x="1027" y="303.68" font-family="Segoe UI" font-size="13" font-weight="700" fill="#123F58" text-anchor="end">
+    <tspan x="1027" y="303.68">0..1</tspan>
+  </text>
+  <polyline points="756,476 756,600" fill="none" stroke="#176D91" stroke-width="1.5" stroke-linejoin="round" />
+  <text x="767" y="498.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="767" y="498.18">1</tspan>
+  </text>
+  <text x="767" y="585.18" font-family="Segoe UI" font-size="13" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="767" y="585.18">0..*</tspan>
+  </text>
+  <polyline points="1032,719 965,719" fill="none" stroke="#176D91" stroke-width="1.5" stroke-linejoin="round" />
+  <text x="968" y="706.68" font-family="Segoe UI" font-size="13" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="968" y="706.68">0..*</tspan>
+  </text>
+  <text x="1028" y="706.68" font-family="Segoe UI" font-size="13" font-weight="700" fill="#123F58" text-anchor="end">
+    <tspan x="1028" y="706.68">1</tspan>
+  </text>
+  <rect x="62" y="1001" width="1388" height="73" rx="10" fill="#F0F8FB" stroke="#C8DFE8" stroke-width="1.35" />
+  <text x="78" y="1026.9" font-family="Segoe UI" font-size="15" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="78" y="1026.9">PK · Primary key  |  FK · Foreign key  |  UQ · Unique  |  NULL · Boleh kosong  |  AI · AUTO_INCREMENT  |  = · Nilai default</tspan>
+  </text>
+  <text x="78" y="1054.04" font-family="Segoe UI" font-size="14" font-weight="400" fill="#33596A" text-anchor="start">
+    <tspan x="78" y="1054.04">Seluruh foreign key memakai ON DELETE CASCADE. ID tabel bertambah otomatis.</tspan>
+  </text>
+</svg>

@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="963" viewBox="0 0 1440 963" role="img">
+  <title>Use Case · SPK Seleksi Calon Karyawan</title>
+  <rect width="1440" height="963" fill="#FFFFFF" />
+  <rect x="64" y="49" width="45" height="5" rx="2" fill="#176D91" stroke="none" stroke-width="1.35" />
+  <text x="64" y="104.1" font-family="Segoe UI" font-size="35" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="64" y="104.1">Use Case Diagram</tspan>
+  </text>
+  <text x="64" y="138.26" font-family="Segoe UI" font-size="16" font-weight="400" fill="#557586" text-anchor="start">
+    <tspan x="64" y="138.26">Sistem Pendukung Keputusan Seleksi Calon Karyawan menggunakan metode SAW</tspan>
+  </text>
+  <rect x="292" y="172" width="852" height="676" rx="18" fill="#FFFFFF" stroke="#C8DFE8" stroke-width="1.35" />
+  <text x="718.0" y="208.34" font-family="Segoe UI" font-size="19" font-weight="700" fill="#123F58" text-anchor="middle">
+    <tspan x="718.0" y="208.34">SPK Seleksi Calon Karyawan</tspan>
+  </text>
+  <text x="489.5" y="243.9" font-family="Segoe UI" font-size="15" font-weight="700" fill="#176D91" text-anchor="middle">
+    <tspan x="489.5" y="243.9">Khusus HRD</tspan>
+  </text>
+  <text x="937.5" y="243.9" font-family="Segoe UI" font-size="15" font-weight="700" fill="#176D91" text-anchor="middle">
+    <tspan x="937.5" y="243.9">HRD dan Pimpinan</tspan>
+  </text>
+  <g fill="none" stroke="#123F58" stroke-width="2.1" stroke-linecap="round">
+    <circle cx="146" cy="447" r="11" />
+    <line x1="146" y1="458" x2="146" y2="485" />
+    <line x1="121" y1="469" x2="171" y2="469" />
+    <line x1="146" y1="485" x2="124" y2="511" />
+    <line x1="146" y1="485" x2="168" y2="511" />
+  </g>
+  <text x="146" y="532" text-anchor="middle" font-family="Segoe UI" font-size="16" font-weight="700" fill="#123F58">HRD</text>
+  <g fill="none" stroke="#123F58" stroke-width="2.1" stroke-linecap="round">
+    <circle cx="1252" cy="425" r="11" />
+    <line x1="1252" y1="436" x2="1252" y2="463" />
+    <line x1="1227" y1="447" x2="1277" y2="447" />
+    <line x1="1252" y1="463" x2="1230" y2="489" />
+    <line x1="1252" y1="463" x2="1274" y2="489" />
+  </g>
+  <text x="1252" y="510" text-anchor="middle" font-family="Segoe UI" font-size="16" font-weight="700" fill="#123F58">Pengguna</text>
+  <g fill="none" stroke="#123F58" stroke-width="2.1" stroke-linecap="round">
+    <circle cx="1252" cy="657" r="11" />
+    <line x1="1252" y1="668" x2="1252" y2="695" />
+    <line x1="1227" y1="679" x2="1277" y2="679" />
+    <line x1="1252" y1="695" x2="1230" y2="721" />
+    <line x1="1252" y1="695" x2="1274" y2="721" />
+  </g>
+  <text x="1252" y="742" text-anchor="middle" font-family="Segoe UI" font-size="16" font-weight="700" fill="#123F58">Pimpinan</text>
+  <ellipse cx="490.5" cy="309.5" rx="160.5" ry="28.5" fill="#D9F0F6" stroke="#176D91" stroke-width="1.3" />
+  <text x="490.5" y="315.2" text-anchor="middle" font-family="Segoe UI" font-size="16" font-weight="700" fill="#123F58">Kelola lowongan</text>
+  <polyline points="173,473 330,309.5" fill="none" stroke="#557586" stroke-width="1.3" stroke-linejoin="round" />
+  <ellipse cx="490.5" cy="393.5" rx="160.5" ry="28.5" fill="#D9F0F6" stroke="#176D91" stroke-width="1.3" />
+  <text x="490.5" y="399.2" text-anchor="middle" font-family="Segoe UI" font-size="16" font-weight="700" fill="#123F58">Kelola kriteria dan bobot</text>
+  <polyline points="173,473 330,393.5" fill="none" stroke="#557586" stroke-width="1.3" stroke-linejoin="round" />
+  <ellipse cx="490.5" cy="477.5" rx="160.5" ry="28.5" fill="#D9F0F6" stroke="#176D91" stroke-width="1.3" />
+  <text x="490.5" y="483.2" text-anchor="middle" font-family="Segoe UI" font-size="16" font-weight="700" fill="#123F58">Kelola kandidat</text>
+  <polyline points="173,473 330,477.5" fill="none" stroke="#557586" stroke-width="1.3" stroke-linejoin="round" />
+  <ellipse cx="490.5" cy="561.5" rx="160.5" ry="28.5" fill="#D9F0F6" stroke="#176D91" stroke-width="1.3" />
+  <text x="490.5" y="567.2" text-anchor="middle" font-family="Segoe UI" font-size="16" font-weight="700" fill="#123F58">Isi atau ubah penilaian</text>
+  <polyline points="173,473 330,561.5" fill="none" stroke="#557586" stroke-width="1.3" stroke-linejoin="round" />
+  <ellipse cx="490.5" cy="645.5" rx="160.5" ry="28.5" fill="#D9F0F6" stroke="#176D91" stroke-width="1.3" />
+  <text x="490.5" y="651.2" text-anchor="middle" font-family="Segoe UI" font-size="16" font-weight="700" fill="#123F58">Simpan ranking ke laporan</text>
+  <polyline points="173,473 330,645.5" fill="none" stroke="#557586" stroke-width="1.3" stroke-linejoin="round" />
+  <ellipse cx="490.5" cy="729.5" rx="160.5" ry="28.5" fill="#D9F0F6" stroke="#176D91" stroke-width="1.3" />
+  <text x="490.5" y="735.2" text-anchor="middle" font-family="Segoe UI" font-size="16" font-weight="700" fill="#123F58">Terapkan bobot hasil simulasi</text>
+  <polyline points="173,473 330,729.5" fill="none" stroke="#557586" stroke-width="1.3" stroke-linejoin="round" />
+  <ellipse cx="937.5" cy="287.0" rx="160.5" ry="27.0" fill="#F0F8FB" stroke="#176D91" stroke-width="1.3" />
+  <text x="937.5" y="292.7" text-anchor="middle" font-family="Segoe UI" font-size="16" font-weight="700" fill="#123F58">Masuk</text>
+  <polyline points="1225,451 1098,287" fill="none" stroke="#557586" stroke-width="1.3" stroke-linejoin="round" />
+  <ellipse cx="937.5" cy="357.0" rx="160.5" ry="27.0" fill="#F0F8FB" stroke="#176D91" stroke-width="1.3" />
+  <text x="937.5" y="362.7" text-anchor="middle" font-family="Segoe UI" font-size="16" font-weight="700" fill="#123F58">Keluar</text>
+  <polyline points="1225,451 1098,357" fill="none" stroke="#557586" stroke-width="1.3" stroke-linejoin="round" />
+  <ellipse cx="937.5" cy="427.0" rx="160.5" ry="27.0" fill="#F0F8FB" stroke="#176D91" stroke-width="1.3" />
+  <text x="937.5" y="432.7" text-anchor="middle" font-family="Segoe UI" font-size="16" font-weight="700" fill="#123F58">Lihat dashboard</text>
+  <polyline points="1225,451 1098,427" fill="none" stroke="#557586" stroke-width="1.3" stroke-linejoin="round" />
+  <ellipse cx="937.5" cy="497.0" rx="160.5" ry="27.0" fill="#F0F8FB" stroke="#176D91" stroke-width="1.3" />
+  <text x="937.5" y="502.7" text-anchor="middle" font-family="Segoe UI" font-size="16" font-weight="700" fill="#123F58">Lihat perhitungan SAW</text>
+  <polyline points="1225,451 1098,497" fill="none" stroke="#557586" stroke-width="1.3" stroke-linejoin="round" />
+  <ellipse cx="937.5" cy="567.0" rx="160.5" ry="27.0" fill="#F0F8FB" stroke="#176D91" stroke-width="1.3" />
+  <text x="937.5" y="572.7" text-anchor="middle" font-family="Segoe UI" font-size="16" font-weight="700" fill="#123F58">Jalankan analisis</text>
+  <polyline points="1225,451 1098,567" fill="none" stroke="#557586" stroke-width="1.3" stroke-linejoin="round" />
+  <ellipse cx="937.5" cy="637.0" rx="160.5" ry="27.0" fill="#F0F8FB" stroke="#176D91" stroke-width="1.3" />
+  <text x="937.5" y="642.7" text-anchor="middle" font-family="Segoe UI" font-size="16" font-weight="700" fill="#123F58">Lihat laporan</text>
+  <polyline points="1225,451 1098,637" fill="none" stroke="#557586" stroke-width="1.3" stroke-linejoin="round" />
+  <ellipse cx="937.5" cy="707.0" rx="160.5" ry="27.0" fill="#F0F8FB" stroke="#176D91" stroke-width="1.3" />
+  <text x="937.5" y="712.7" text-anchor="middle" font-family="Segoe UI" font-size="16" font-weight="700" fill="#123F58">Cetak laporan</text>
+  <polyline points="1225,451 1098,707" fill="none" stroke="#557586" stroke-width="1.3" stroke-linejoin="round" />
+  <ellipse cx="937.5" cy="777.0" rx="160.5" ry="27.0" fill="#F0F8FB" stroke="#176D91" stroke-width="1.3" />
+  <text x="937.5" y="782.7" text-anchor="middle" font-family="Segoe UI" font-size="16" font-weight="700" fill="#123F58">Tetapkan keputusan seleksi</text>
+  <polyline points="1225,451 1098,777" fill="none" stroke="#557586" stroke-width="1.3" stroke-linejoin="round" />
+  <polyline points="146,436 146,151 1252,151 1252,414" fill="none" stroke="#176D91" stroke-width="1.5" stroke-linejoin="round" />
+  <polygon points="1247.00,402.00 1252.00,414.00 1257.00,402.00" fill="#FFFFFF" stroke="#176D91" stroke-width="1.5" stroke-linejoin="round" />
+  <polyline points="1279,683 1340,683 1340,450 1279,450" fill="none" stroke="#176D91" stroke-width="1.5" stroke-linejoin="round" />
+  <polygon points="1291.00,445.00 1279.00,450.00 1291.00,455.00" fill="#FFFFFF" stroke="#176D91" stroke-width="1.5" stroke-linejoin="round" />
+  <text x="316" y="896.4" font-family="Segoe UI" font-size="15" font-weight="700" fill="#123F58" text-anchor="start">
+    <tspan x="316" y="896.4">HRD dan Pimpinan mewarisi akses dari aktor Pengguna.</tspan>
+  </text>
+  <text x="316" y="922.9" font-family="Segoe UI" font-size="15" font-weight="400" fill="#557586" text-anchor="start">
+    <tspan x="316" y="922.9">Menu Analisis mencakup uji sensitivitas, simulasi bobot, dan optimasi anggaran.</tspan>
+  </text>
+</svg>

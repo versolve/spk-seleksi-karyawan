@@ -1,0 +1,20 @@
+/* Khusus halaman Analisis */
+.lompat { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-bottom: 8px; font-weight: 600; }
+.bagian { border-top: 2px solid var(--tinta); margin-top: 40px; padding-top: 20px; scroll-margin-top: 16px; }
+.bagian h2 { margin: 0 0 8px; font-size: 22px; }
+.bagian h3 { font-size: 17px; margin: 28px 0 8px; }
+.rentang { position: relative; height: 14px; min-width: 200px; background: #f3c9c6; border-radius: 2px; }
+.rentang i { position: absolute; inset-block: 0; background: #6fb58d; }
+.rentang b { position: absolute; inset-block: -5px; width: 4px; margin-left: -2px; background: var(--tinta); }
+.simulasi { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 32px; align-items: start; }
+.geser { display: grid; grid-template-columns: minmax(0, 1fr) auto; margin-bottom: 14px; }
+.geser label { margin: 0; }
+.geser output { font-weight: 600; }
+.geser input[type=range] { grid-column: 1 / -1; padding: 0; border: 0; height: 32px; accent-color: var(--map); }
+.naik { color: var(--hijau); font-weight: 600; }
+.turun { color: var(--merah); font-weight: 600; }
+.sebaris { display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: flex-end; margin-bottom: 16px; }
+.sebaris input:not([type=checkbox]) { width: 140px; }
+.sebaris select { width: auto; }
+.terpilih > * { background: #e8f5ee; }
+@media (max-width: 760px) { .simulasi { grid-template-columns: minmax(0, 1fr); gap: 16px; } .rentang { min-width: 120px; } }
